@@ -1,6 +1,6 @@
 {
   "title": "TumorLab Research: computational oncology research and reproducibility collections",
-  "description": "Research companion to TumorLab, BioAlchemist and TumorDex. The initial collection preserves the previously public IMPROVE cross-study dataset qualification audits, synthetic regression tests, methods, and provenance. No private model weights, patient records, raw datasets, or clinically validated treatment claims are included.",
+  "description": "Scientific research companion to TumorLab, BioAlchemist and TumorDex. Contains public IMPROVE cross-study dataset qualification audits and synthetic regression tests, and seven aggregate scientific research notes documenting predictive generalization, multi-omic interaction effects, genetic perturbation specificity, RNA time-context behavior, BeatAML and FIMM external response evaluations, and cross-assay pilots. Positive, null and negative findings are retained with their experimental boundaries. No private implementation, weights, patient records, raw datasets or clinical treatment recommendations are included.",
   "creators": [
     {
       "name": "Fawaz, Ziad",
@@ -12,7 +12,12 @@
     "pharmacogenomics",
     "drug response",
     "reproducibility",
-    "data provenance"
+    "data provenance",
+    "genetic perturbation",
+    "multi-omics",
+    "external validation",
+    "LINCS",
+    "AML"
   ],
   "related_identifiers": [
     {

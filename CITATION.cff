@@ -7,7 +7,7 @@ authors:
     given-names: Ziad
     affiliation: OMEGAZNRJ LLC
 repository-code: "https://github.com/OMEGAZNRJ-Research-Engine/TumorLab-Research"
-abstract: "A research companion to TumorLab. The initial collection preserves publicly released read-only IMPROVE cross-study audits and synthetic regression tests for data qualification."
+abstract: "A research companion to TumorLab. Contains publicly released IMPROVE cross-study audits and synthetic regression tests, plus aggregate findings on biological context, drug-response generalization, genetic perturbations, and external oncology evaluations."
 keywords:
   - computational oncology
   - pharmacogenomics

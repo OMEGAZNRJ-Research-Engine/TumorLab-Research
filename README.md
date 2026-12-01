@@ -12,11 +12,13 @@ TumorLab investigates computational oncology, including molecular-state represen
 |---|---|---|
 | [IMPROVE cross-study audits](collections/improve-cross-study-audits/README.md) | Read-only data qualification, chemical identity, study overlap, numeric feature quality, and controlled graph-distance diagnostics | Previously public, independently downloadable source and synthetic regression tests |
 
-The initial collection is an exact snapshot of the previously public audit repository at commit `74fef1176ff5b12a8c870997a49433cc80652894`. Its original authorship, source attribution, release manifest and MIT license are retained. See [collection provenance](docs/collection-provenance.md) and [reproduction instructions](docs/reproducibility.md).
+| [Scientific findings](findings/README.md) | Seven research notes on generalization, multi-omic interactions, genetic specificity, molecular time context, BeatAML, FIMM, and cross-assay pilots | Aggregate experimental evidence, including null and negative findings |
+
+The initial audit collection is an exact snapshot of the previously public audit repository at commit `74fef1176ff5b12a8c870997a49433cc80652894`. Its original authorship, source attribution, release manifest and MIT license are retained. See [collection provenance](docs/collection-provenance.md) and [reproduction instructions](docs/reproducibility.md).
 
 ## Scientific boundaries
 
-The included audit collection does not train or evaluate a treatment-response predictor. Its observations concern static cell-line assays and dataset qualification, not clinical outcomes. No clinical treatment recommendation or validated patient-specific simulator is supplied. Future scientific releases should distinguish measured observations, predictions, hypotheses, negative results and clinical validation.
+The included audit collection does not train or evaluate a treatment-response predictor. Its observations concern static cell-line assays and dataset qualification, not clinical outcomes. No clinical treatment recommendation or validated patient-specific simulator is supplied. The scientific findings collection separately documents completed predictive-model evaluations, measured observations, hypotheses, negative results and limitations. Its aggregate extracts do not independently reproduce the proprietary model evaluations; see the findings evidence register.
 
 ## Citation and archiving
 
@@ -26,4 +28,4 @@ See [CITATION.cff](CITATION.cff) and [Zenodo release instructions](docs/zenodo-r
 
 The original IMPROVE audit collection retains its accompanying MIT license. Its source datasets and dependencies retain their original terms. No additional license for the new repository-level documentation or future TumorLab software is asserted by this preparation commit; the rights holder must select the release license before publication.
 
-No patient-level records, raw datasets, model weights, credentials, or private development history are included.
+No patient-level records, raw datasets, model weights, credentials, or private development history are included. Publication notes are not a full release of internal engineering documentation, and do not assert completed patent clearance or peer review.
