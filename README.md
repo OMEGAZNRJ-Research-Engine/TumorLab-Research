@@ -1,3 +1,5 @@
+https://doi.org/10.5281/zenodo.24707985
+
 # TumorLab Research
 
 Scientific research companion to TumorLab, BioAlchemist and TumorDex, maintained by OMEGAZNRJ LLC.
