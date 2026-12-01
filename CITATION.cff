@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this research collection, please cite this repository and the original data sources described in the collection."
+title: "TumorLab Research: computational oncology research and reproducibility collections"
+type: software
+authors:
+  - family-names: Fawaz
+    given-names: Ziad
+    affiliation: OMEGAZNRJ LLC
+repository-code: "https://github.com/OMEGAZNRJ-Research-Engine/TumorLab-Research"
+abstract: "A research companion to TumorLab. The initial collection preserves publicly released read-only IMPROVE cross-study audits and synthetic regression tests for data qualification."
+keywords:
+  - computational oncology
+  - pharmacogenomics
+  - drug response
+  - reproducibility
+  - data provenance

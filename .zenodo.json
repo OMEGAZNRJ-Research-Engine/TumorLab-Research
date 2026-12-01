@@ -1,0 +1,24 @@
+{
+  "title": "TumorLab Research: computational oncology research and reproducibility collections",
+  "description": "Research companion to TumorLab, BioAlchemist and TumorDex. The initial collection preserves the previously public IMPROVE cross-study dataset qualification audits, synthetic regression tests, methods, and provenance. No private model weights, patient records, raw datasets, or clinically validated treatment claims are included.",
+  "creators": [
+    {
+      "name": "Fawaz, Ziad",
+      "affiliation": "OMEGAZNRJ LLC"
+    }
+  ],
+  "keywords": [
+    "computational oncology",
+    "pharmacogenomics",
+    "drug response",
+    "reproducibility",
+    "data provenance"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.15258883",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ]
+}
