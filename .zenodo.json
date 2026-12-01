@@ -1,6 +1,6 @@
 {
   "title": "TumorLab Research: computational oncology research and reproducibility collections",
-  "description": "Scientific research companion to TumorLab, BioAlchemist and TumorDex. Contains public IMPROVE cross-study dataset qualification audits and synthetic regression tests, and seven aggregate scientific research notes documenting predictive generalization, multi-omic interaction effects, genetic perturbation specificity, RNA time-context behavior, BeatAML and FIMM external response evaluations, and cross-assay pilots. Positive, null and negative findings are retained with their experimental boundaries. No private implementation, weights, patient records, raw datasets or clinical treatment recommendations are included.",
+  "description": "Scientific research companion to TumorLab, BioAlchemist and TumorDex. Includes the IMPROVE cross-study audit collection, a consolidated twelve-finding report on pharmacological, genetic, temporal and cross-assay research, and two external-source scientific studies with compressed aggregate numerical tables and metadata: BeatAML2-to-FIMM AML response transfer and grouped PDX tumor-volume prediction. Empirical nominal-90% interval coverage is reported with its limitations. Original data, patient-level records, proprietary training scripts and weights are not distributed. No clinical validation or treatment recommendation is asserted.",
   "creators": [
     {
       "name": "Fawaz, Ziad",
@@ -17,12 +17,30 @@
     "multi-omics",
     "external validation",
     "LINCS",
-    "AML"
+    "AML",
+    "conformal calibration",
+    "patient-derived xenograft",
+    "longitudinal tumor volume"
   ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.15258883",
       "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.7370747",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.ccell.2022.07.002",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1038/nm.3954",
+      "relation": "references",
       "scheme": "doi"
     }
   ]

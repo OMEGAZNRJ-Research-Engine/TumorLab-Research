@@ -12,6 +12,8 @@ TumorLab investigates computational oncology, including molecular-state represen
 |---|---|---|
 | [IMPROVE cross-study audits](collections/improve-cross-study-audits/README.md) | Read-only data qualification, chemical identity, study overlap, numeric feature quality, and controlled graph-distance diagnostics | Previously public, independently downloadable source and synthetic regression tests |
 | [Scientific findings](findings/README.md) | Seven research notes on generalization, multi-omic interactions, genetic specificity, molecular time context, BeatAML, FIMM, and cross-assay pilots | Aggregate experimental evidence, including null and negative findings |
+| [External-source studies](studies/README.md) | FIMM AML cross-cohort transfer and PDX tumor-volume dynamics | Two detailed reports with compressed machine-readable aggregate evidence and metadata |
+| [Consolidated scientific report](reports/TumorLab_Scientific_Findings_v1_0.md) | Twelve research findings and biological interpretations | Cumulative research synthesis with evidence lineage |
 
 The initial audit collection is an exact snapshot of the previously public audit repository at commit `74fef1176ff5b12a8c870997a49433cc80652894`. Its original authorship, source attribution, release manifest and MIT license are retained. See [collection provenance](docs/collection-provenance.md) and [reproduction instructions](docs/reproducibility.md).
 
